@@ -1,0 +1,12 @@
+services:
+  backend:
+    image: abhishek610/littlelemonproject:backend
+    ports:
+      - '8000:8000'
+
+  frontend:
+    image: abhishek610/littlelemonproject:frontend
+    ports:
+      - '5173:80'
+    depends_on:
+      - backend
